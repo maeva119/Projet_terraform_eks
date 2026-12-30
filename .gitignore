@@ -1,7 +1,21 @@
+# Terraform
 .terraform/
+.external_modules/
 *.tfstate
 *.tfstate.*
-__pycache__/
-.venv/
-.coverage
-coverage.xml
+*.tfplan
+crash.log
+crash.*.log
+
+# Variables sensibles
+*.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Identifiants AWS
+.aws/
+credentials
+*.pem
+*.key
+.env
+.env.*
